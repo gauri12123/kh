@@ -1,0 +1,13 @@
+# Python dependencies (for existing backend components if needed)
+pdfplumber
+sentence-transformers
+scikit-learn
+numpy
+pandas
+python-docx
+openai
+supabase
+PyMuPDF
+
+# Note: Main application now runs on Node.js/Express
+# Install Node.js dependencies with: npm install

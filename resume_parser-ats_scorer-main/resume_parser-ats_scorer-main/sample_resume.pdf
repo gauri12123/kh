@@ -1,0 +1,47 @@
+John Doe
+johndoe@example.com
+555-123-4567
+
+SUMMARY
+Experienced software developer with 5 years of experience in web development, specializing in JavaScript, Node.js, and React.
+
+SKILLS
+- JavaScript
+- Node.js
+- Express.js
+- React
+- HTML/CSS
+- Git
+- MongoDB
+- SQL
+- REST APIs
+- TypeScript
+
+EXPERIENCE
+Senior Software Developer
+ABC Tech, Inc. - New York, NY
+January 2020 - Present
+- Developed and maintained web applications using React and Node.js
+- Implemented RESTful APIs for client-server communication
+- Collaborated with cross-functional teams to deliver high-quality software
+- Mentored junior developers and conducted code reviews
+
+Web Developer
+XYZ Solutions - San Francisco, CA
+June 2018 - December 2019
+- Built responsive web applications using JavaScript and modern frameworks
+- Worked with backend teams to integrate frontend with APIs
+- Participated in agile development processes
+
+EDUCATION
+Bachelor of Science in Computer Science
+University of Technology - 2018
+
+PROJECTS
+E-commerce Platform
+- Developed a full-stack e-commerce application using MERN stack
+- Implemented user authentication, product catalog, and payment processing
+
+Portfolio Website
+- Created a responsive personal portfolio using React
+- Deployed on AWS with CI/CD pipeline
